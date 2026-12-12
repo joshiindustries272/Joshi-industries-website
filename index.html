@@ -1,124 +1,54 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joshi Industries | Banswara Rajasthan</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#111;
- color:#fff;
- line-height:1.6;
-}
-header{
- background:#080808;
- padding:25px 15px;
- text-align:center;
- border-bottom:2px solid #d4af37;
-}
-header h1{
- color:#d4af37;
- font-size:30px;
- margin:0;
-}
-header p{color:#eee;margin:5px}
-nav{
- background:#222;
- padding:14px;
- text-align:center;
-}
-nav a{
- color:#d4af37;
- text-decoration:none;
- margin:8px;
- font-weight:bold;
-}
-.hero{
- text-align:center;
- padding:65px 15px;
- background:linear-gradient(135deg,#171717,#39301a);
-}
-.hero h2{
- color:#e5c45c;
- font-size:30px;
-}
-.hero p{font-size:18px}
-.btn{
- display:inline-block;
- background:#d4af37;
- color:#111;
- padding:12px 24px;
- border-radius:6px;
- text-decoration:none;
- font-weight:bold;
- margin:10px;
-}
-section{
- padding:35px 15px;
- max-width:1000px;
- margin:auto;
-}
-h2.title{
- text-align:center;
- color:#d4af37;
- margin-bottom:25px;
-}
-.products{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:18px;
-}
-.card{
- background:#222;
- border:1px solid #a98a2c;
- border-radius:10px;
- padding:22px;
- text-align:center;
-}
-.card .symbol{
- font-size:45px;
-}
-.card h3{color:#e5c45c}
-.card p{color:#ddd}
-.about{
- background:#1d1d1d;
- border-radius:10px;
- padding:25px;
- text-align:center;
-}
-.contact{text-align:center}
-footer{
- background:#080808;
- border-top:2px solid #d4af37;
- text-align:center;
- padding:22px;
- color:#ddd;
-}
-footer strong{color:#d4af37}
-
-.card img{
-width:100%;
-max-width:100%;
-height:220px;
-display:block;
-object-fit:contain;
-border-radius:8px;
-
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#002b12;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header{text-align:center;background:#001b0b;padding:20px;border-bottom:4px solid #ffd700}
+header h1{color:#ffdf00;font-size:34px;margin:0}
+header p{margin:5px}
+.logo{font-size:32px;color:#ffdf00}
+.tag{display:inline-block;background:#ffdf00;color:#111;padding:6px 15px;border-radius:25px;font-weight:bold}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;padding:15px;background:#00451d;border-bottom:3px solid #ffd700}
+nav a{color:#ffdf00;text-decoration:none;font-weight:bold}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:35px 5%;background:linear-gradient(120deg,#001b0b,#075324)}
+.hero h2{font-size:36px;color:#ffdf00}
+.hero img{width:100%;border-radius:18px}
+.btn{display:inline-block;background:#ffdf00;color:#111;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px}
+section{padding:35px 5%}
+.heading{text-align:center;color:#ffdf00;font-size:30px}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#003c19;border:3px solid #ffdf00;border-radius:18px;padding:12px;text-align:center}
+.card img{width:100%;height:250px;object-fit:cover;border-radius:12px}
+.card h3{color:#ffdf00;font-size:24px}
+.features{display:flex;justify-content:space-around;flex-wrap:wrap;gap:15px;padding:22px;background:#001b0b;color:#ffdf00;font-weight:bold}
+.about{display:grid;grid-template-columns:1fr 270px;gap:25px;align-items:center;background:#003518;border:3px solid #ffdf00;border-radius:20px;padding:20px}
+.about h2{color:#ffdf00}
+.owner{text-align:center}
+.owner img{width:100%;height:280px;object-fit:cover;border:4px solid #ffdf00;border-radius:18px}
+.owner h3{color:#ffdf00}
+.contact{text-align:center;background:#001b0b;border-top:3px solid #ffdf00}
+footer{text-align:center;background:#001005;padding:18px;color:#ffdf00}
+@media(max-width:650px){
+.hero{grid-template-columns:1fr;text-align:center}
+.products{grid-template-columns:1fr}
+.about{grid-template-columns:1fr;text-align:center}
+.owner{grid-row:1}
+header h1{font-size:27px}
 }
 </style>
 </head>
-
-
 <body>
 
 <header>
+<div class="logo">🏆 JI</div>
 <h1>JOSHI INDUSTRIES</h1>
 <p>CEMENT PRODUCTS | BANSWARA RAJASTHAN</p>
-<p>Strong • Durable • Handmade • Folding Design</p>
+<div class="tag">हाथ से बनी मजबूत और टिकाऊ सीमेंट फर्नीचर</div>
 </header>
 
 <nav>
@@ -129,81 +59,67 @@ border-radius:8px;
 </nav>
 
 <div class="hero" id="home">
+<div>
 <h2>Welcome to Joshi Industries</h2>
-<p>Quality Handmade Cement Benches & Table Sets</p>
-<p>Strong • Durable • Unique Design</p>
-<a class="btn" href="#products">VIEW PRODUCTS</a>
+<h3>Handmade Cement Benches & Table Sets</h3>
+<p>✔ Strong & Durable</p>
+<p>✔ Handmade Quality</p>
+<p>✔ Unique Folding Design</p>
+<a class="btn" href="#products">VIEW PRODUCTS →</a>
+</div>
+<img src="blue-yellow-table-set.png" alt="Joshi Industries Table Set">
 </div>
 
 <section id="products">
-<h2 class="title">OUR PRODUCTS</h2>
+<h2 class="heading">OUR PRODUCTS</h2>
 <div class="products">
 
 <div class="card">
-
-<div class="symbol"><img src="file_0000000084b882118f8e9497f993f38c.png"></div>
-<h3>2 Seater Bench</h3>
+<img src="bench-4seater.jpg" alt="4 Seater Bench">
+<h3>4 Seater Bench</h3>
 <p>Strong & Durable Cement Bench</p>
-<p>Handmade Quality</p>
-</div>
-<div class="card">
-<div class="symbol"><img src="IMG-20260728-WA0009.jpg" alt="3 Seater Bench" style="width:100%;max-width:400px;height:auto;border-radius:10px;"></div>
-<h3>3 Seater Bench</h3>
-<p>Beautiful Garden Bench</p>
 <p>Length: 5 Feet</p>
 </div>
 
-
 <div class="card">
-<div class="symbol">🪑</div>
-<h3>4 Seater Table Set</h3>
-<p>Premium Cement Furniture</p
-    
-
-<img src="Screenshot_20261212_172154.jpg" alt="4 Seater Silver Table Set" style="width:100%;border-radius:10px;margin:10px 0;">                        
-</div>
-
-<div class="card">
-<div class="symbol">🪑</div>
+<img src="table-6seater.jpg" alt="6 Seater Table Set">
 <h3>6 Seater Table Set</h3>
-<p>Premium Handmade Table Set</p>
+<p>Premium Handmade Cement Table Set</p>
 <p>Length: 5 Feet</p>
 </div>
 
 </div>
 </section>
+
+<div class="features">
+<span>💪 High Strength</span>
+<span>🛡️ Long Life</span>
+<span>🔄 Folding Design</span>
+<span>🛠️ Easy Maintenance</span>
+</div>
 
 <section id="about">
-<h2 class="title">ABOUT JOSHI INDUSTRIES</h2>
 <div class="about">
-<h3>Handmade Cement Furniture</h3>
-<p>Joshi Industries manufactures handmade cement benches and table sets with quality, strength and unique designs.</p>
-<p>Our products are suitable for gardens, parks, farmhouses, hospitals, temples and public places.</p>
-<p><strong>Factory Owner: Arvind Kumar Joshi</strong></p>
-<p>Banswara, Rajasthan, India</p>
+<div>
+<h2>ABOUT JOSHI INDUSTRIES</h2>
+<p><strong>Joshi Industries</strong>, Banswara (Rajasthan) is a small village factory manufacturing high-quality handmade cement benches, table sets and outdoor seating products.</p>
+<p>We supply strong, durable and unique designs for parks, gardens, temples, hospitals, schools, government places and home courtyards.</p>
+</div>
+<div class="owner">
+<img src="owner.jpg" alt="Factory Owner Arvind Kumar Joshi">
+<h3>Factory Owner</h3>
+<strong>Arvind Kumar Joshi</strong>
+</div>
 </div>
 </section>
 
-<section id="contact">
-<h2 class="title">CONTACT US</h2>
-<div class="contact">
-<h3>Joshi Industries</h3>
-<p>Owner: Arvind Kumar Joshi</p>
-<p>Village: Dashhara Pada</p>
-<p>Panchayat: Bhachdiya</p>
-<p>Banswara, Rajasthan, India</p>
-<p>Call / WhatsApp: 9460410272</p>
-<a class="btn" href="https://wa.me/919460410272">CONTACT ON WHATSAPP</a>
-<a class="btn" href="tel:+919460410272">CALL NOW</a>
-</div>
+<section class="contact" id="contact">
+<h2 class="heading">CONTACT US</h2>
+<a class="btn" href="tel:9460410272">📞 Contact Us</a>
+<a class="btn" href="https://wa.me/919460410272">WhatsApp Inquiry</a>
+<p>📍 Banswara, Rajasthan, India</p>
 </section>
 
-<footer>
-<strong>JOSHI INDUSTRIES</strong>
-<p>Cement Products | Banswara Rajasthan</p>
-<p>© 2026 Joshi Industries. All Rights Reserved.</p>
-</footer>
-
+<footer>© Joshi Industries | Banswara Rajasthan</footer>
 </body>
 </html>
-
